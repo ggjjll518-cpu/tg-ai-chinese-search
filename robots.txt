@@ -1,1 +1,6 @@
 
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ggjjll518-cpu.github.io/tg-ai-chinese-search/sitemap.xml
